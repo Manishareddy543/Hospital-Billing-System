@@ -34,8 +34,31 @@ A Python and MySQL-based Hospital Billing System designed to manage hospital ope
 - SQL file: database/hospitalbilling.sql
 - Includes table creation and sample records.
   
-## Application Output
-Main Menu
+## Application Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Patient Details
+![Patient Details](screenshots/patient-details.png)
+
+### Doctor Details
+![Doctor Details](screenshots/doctor-details.png)
+
+### Treatment Details
+![Treatment Details](screenshots/treatment-details.png)
+
+### Medicine Details
+![Medicine Details](screenshots/medicine-details.png)
+
+### Bill Generation
+![Bill Generation](screenshots/bill-generation.png)
+
+### PDF Invoice
+[View Invoice PDF](screenshots/Invoice_14.pdf)
+
+### Daily Collection Report
+![Daily Collection Report](screenshots/daily-collection-report.png)
 
 ## Author
 Manisha Reddy
