@@ -36,7 +36,6 @@ A Python and MySQL-based Hospital Billing System designed to manage hospital ope
   
 ## Application Output
 Main Menu
-![Hospital Billing System Dashboard](hospital%20billing%20dashboard.png)
 
 ## Author
 Manisha Reddy
