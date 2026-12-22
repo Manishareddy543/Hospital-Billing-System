@@ -26,7 +26,7 @@ A Python and MySQL-based Hospital Billing System designed to manage hospital ope
    `pip install mysql-connector-python reportlab`
 4. Configure your MySQL database connection.
 5. Run the application:
-   `python hospitalbilling.py`
+   `python hospitalbillingsystem.py`
 
 ## Database
 - Database: MySQL
