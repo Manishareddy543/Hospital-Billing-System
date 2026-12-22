@@ -1,7 +1,6 @@
-## Hospital Billing System
+# Hospital Billing System
 
-## Project Description
-A Python and MySQL-based Hospital Billing System designed to manage hospital operations efficiently.
+A Python and MySQL-based application to manage hospital operations, including patients, doctors, appointments, pharmacy, billing, payments, and reports.
 
 ## Features
 - Patient Management
@@ -33,7 +32,7 @@ A Python and MySQL-based Hospital Billing System designed to manage hospital ope
 - Database Name: hospitalbilling
 - SQL file: database/hospitalbilling.sql
 - Includes table creation and sample records.
-  
+
 ## Application Screenshots
 
 ### Main Menu
