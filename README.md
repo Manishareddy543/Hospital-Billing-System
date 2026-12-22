@@ -1,2 +1,35 @@
-# Hospital-Billing-System
-Hospital Billing System-A Python and MySQL-based application to manage patients,doctors,appointments,billing,pharmacy and reports.
+# Hospital Billing System
+
+## Project Description
+A Python and MySQL-based Hospital Billing System designed to manage hospital operations efficiently.
+
+## Features
+- Patient Management
+- Doctor Management
+- Appointment Management
+- Consultation Management
+- Pharmacy Management
+- Billing and Payment Management
+- Reports Generation
+- PDF Invoice Generation
+
+## Technologies Used
+- Python
+- MySQL
+- MySQL Connector
+- ReportLab
+
+## Installation
+1. Install Python.
+2. Install MySQL.
+3. Install required Python packages:
+   `pip install mysql-connector-python reportlab`
+4. Configure your MySQL database connection.
+5. Run the application:
+   `python hospitalbilling.py`
+
+## Author
+Manisha Reddy
+
+## Project Type
+Academic / Personal Project
