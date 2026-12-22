@@ -1024,7 +1024,7 @@ def due_amount_report():
 def admin_menu():
     while True:
         print('='*70)
-        print(' '*20, "Hospital Billing System", ' '*30)
+        print(' '*20, "Hospital Billing System-Admin Menu", ' '*30)
         print('='*70)
         print("1. Add Patient")
         print("2. View Patient")
