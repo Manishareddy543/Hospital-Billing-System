@@ -1,4 +1,4 @@
-# Hospital Billing System
+## Hospital Billing System
 
 ## Project Description
 A Python and MySQL-based Hospital Billing System designed to manage hospital operations efficiently.
@@ -28,8 +28,12 @@ A Python and MySQL-based Hospital Billing System designed to manage hospital ope
 5. Run the application:
    `python hospitalbilling.py`
 
+## Application Output
+Main Menu
+
+
 ## Author
 Manisha Reddy
 
 ## Project Type
-Academic / Personal Project
+Personal Project
