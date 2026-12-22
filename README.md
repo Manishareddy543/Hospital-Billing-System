@@ -28,6 +28,12 @@ A Python and MySQL-based Hospital Billing System designed to manage hospital ope
 5. Run the application:
    `python hospitalbilling.py`
 
+## Database
+- Database: MySQL
+- Database Name: hospitalbilling
+- SQL file: database/hospitalbilling.sql
+- Includes table creation and sample records.
+  
 ## Application Output
 Main Menu
 
